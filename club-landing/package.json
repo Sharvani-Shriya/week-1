@@ -1,0 +1,26 @@
+{
+  "name": "loopback-tech-club",
+  "version": "1.0.0",
+  "description": "Responsive landing page for a college technical club",
+  "main": "index.js",
+  "scripts": {
+    "test": "node scripts/audit.mjs",
+    "build:css": "tailwindcss -i src/input.css -o dist/styles.css --minify",
+    "build": "npm run build:css && node scripts/copy-static.mjs",
+    "watch": "tailwindcss -i src/input.css -o dist/styles.css --watch",
+    "serve": "npx --yes http-server dist -p 8080 -c-1",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "playwright": "^1.66.0",
+    "tailwindcss": "^4.3.5"
+  },
+  "dependencies": {
+    "@fontsource-variable/space-grotesk": "^5.3.1"
+  },
+  "private": "true"
+}

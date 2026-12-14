@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+/* Tell Tailwind which files to scan for class names. */
+@source "./index.html";
+
+/* Self-hosted font (copied to dist/fonts by the build). No external requests. */
+@font-face {
+  font-family: "Space Grotesk Variable";
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300 700;
+  src: url("./fonts/space-grotesk-latin-wght-normal.woff2") format("woff2-variations");
+}
+
+@theme {
+  --font-sans: "Space Grotesk Variable", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, sans-serif;
+
+  /* Palette */
+  --color-ink: #0f1b2d;      /* text, borders, footer */
+  --color-paper: #edf1f5;    /* page background */
+  --color-signal: #ffd23f;   /* hi-vis yellow: the one loud accent */
+  --color-circuit: #1b4fd1;  /* links and focus on light surfaces */
+  --color-board: #0b6e5a;    /* confirmation text */
+}
+
+@layer base {
+  html {
+    /* Respect the user's browser font size; everything is rem-based. */
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 1rem;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+    line-height: 1.6;
+    /* Lets long words/emails wrap instead of forcing sideways scroll when text is enlarged. */
+    overflow-wrap: anywhere;
+  }
+
+  /* One visible focus style everywhere. Two-tone ring stays visible on any background. */
+  :focus-visible {
+    outline: 3px solid var(--color-circuit);
+    outline-offset: 3px;
+    box-shadow: 0 0 0 6px #fff;
+    border-radius: 2px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-signal);
+    box-shadow: 0 0 0 6px var(--color-ink);
+  }
+}
+
+@layer components {
+  /* Blueprint graph paper behind the hero. Decorative only. */
+  .grid-paper {
+    background-color: var(--color-paper);
+    background-image:
+      linear-gradient(to right, rgb(27 79 209 / 0.10) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(27 79 209 / 0.10) 1px, transparent 1px);
+    background-size: 2rem 2rem;
+  }
+}
+
+/* Honour reduced-motion: only transitions exist, and they are switched off here. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

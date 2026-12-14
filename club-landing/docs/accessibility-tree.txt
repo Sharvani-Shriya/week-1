@@ -1,0 +1,105 @@
+- link "Skip to main content":
+  - /url: "#main"
+- banner:
+  - link "Loopback Tech Club":
+    - /url: "#top"
+  - navigation "Main":
+    - list:
+      - listitem:
+        - link "Events":
+          - /url: "#events"
+      - listitem:
+        - link "Join":
+          - /url: "#join"
+      - listitem:
+        - link "Contact":
+          - /url: "#contact"
+- main:
+  - region "Build it. Break it. Ship it together.":
+    - heading "Build it. Break it. Ship it together." [level=1]
+    - paragraph: Loopback is Eastbrook College's student tech club. We run weekly build nights, hands-on workshops and one big hackathon a term. Any major, any skill level.
+    - paragraph:
+      - link "Join the club":
+        - /url: "#join"
+      - link "See upcoming events":
+        - /url: "#events"
+    - paragraph: "Every Wednesday: Build Night"
+    - term: When
+    - definition: 6:00 to 9:00 pm
+    - term: Where
+    - definition: Lab 204, Engineering Block
+    - term: Bring
+    - definition: A laptop, or just curiosity. We have spare boards.
+  - region "Upcoming events":
+    - heading "Upcoming events" [level=2]
+    - paragraph: Free for members. Non-members can drop in to any workshop.
+    - list:
+      - listitem:
+        - article:
+          - time: Wed 20 Jan 2027
+          - text: Workshop
+          - heading "Git and GitHub from zero" [level=3]
+          - paragraph: 6:00 to 8:00 pm · Lab 204, Engineering Block
+          - paragraph: Make your first commit, open a pull request and resolve a merge conflict on purpose.
+          - paragraph:
+            - link "Save a spot for Git and GitHub from zero":
+              - /url: "#join"
+      - listitem:
+        - article:
+          - time: Sat 30 Jan 2027
+          - text: Hackathon
+          - 'heading "Hack the Quad: 24 hours" [level=3]'
+          - paragraph: 10:00 am start · Student Union, Hall B
+          - paragraph: Teams of up to four build anything that solves a campus problem. Food and power strips provided.
+          - paragraph:
+            - link "Save a spot for Hack the Quad":
+              - /url: "#join"
+      - listitem:
+        - article:
+          - time: Wed 10 Feb 2027
+          - text: Hardware
+          - 'heading "Soldering 101: blinking badge" [level=3]'
+          - paragraph: 6:00 to 8:30 pm · Makerspace
+          - paragraph: Solder a small LED badge kit and take it home. No experience needed; safety glasses supplied.
+          - paragraph:
+            - link "Save a spot for Soldering 101":
+              - /url: "#join"
+      - listitem:
+        - article:
+          - time: Thu 25 Feb 2027
+          - text: Talk
+          - 'heading "Alumni talk: shipping to a million users" [level=3]'
+          - paragraph: 5:30 pm · Lecture Theatre 3
+          - paragraph: A Loopback alumna explains what changed between her first side project and her first production outage.
+          - paragraph:
+            - link "Save a spot for the alumni talk":
+              - /url: "#join"
+  - region "Become a member":
+    - heading "Become a member" [level=2]
+    - paragraph: "Membership is free for Eastbrook students. You get:"
+    - list:
+      - listitem: After-hours access to Lab 204 and the Makerspace
+      - listitem: Priority seats at workshops and the hackathon
+      - listitem: A mentor from a year above you
+    - paragraph:
+      - strong: Mockup only.
+      - text: This form does not send or save anything. Registrations are not persisted until a backend is added.
+    - text: Full name
+    - textbox "Full name" [required]
+    - text: College email
+    - textbox "College email" [required]
+    - paragraph: For example, ada@eastbrook.example
+    - button "Join the club"
+    - status
+- contentinfo "Contact":
+  - heading "Contact" [level=2]
+  - paragraph: Questions about membership, sponsoring an event, or borrowing the soldering kit? Write to us.
+  - term: Email
+  - definition:
+    - link "loopback@eastbrook.example":
+      - /url: mailto:loopback@eastbrook.example
+  - term: Room
+  - definition: Lab 204, Engineering Block, Eastbrook College
+  - term: Office hours
+  - definition: Wednesdays, 4:00 to 5:30 pm
+  - paragraph: Sample content for a design exercise. Loopback and Eastbrook College are fictional.
